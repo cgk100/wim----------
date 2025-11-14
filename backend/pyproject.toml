@@ -1,0 +1,16 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.121.1",
+    "pydantic-ai>=1.15.0",
+    "pydantic-ai-slim[openai]>=1.15.0",
+    "uvicorn>=0.38.0",
+    "python-dotenv>=1.0.1",
+    "pydantic>=2.12.4",
+    "emoji>=2.15.0",
+    "comtypes>=1.4.13",
+]
