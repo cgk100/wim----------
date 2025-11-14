@@ -1,5 +1,5 @@
 
-# WIM（微信聊天舆情系统）
+# WIM（微信消息舆情分析）
 ![产品截图](./public/1.png "wim截图")
 **项目概述**
 - WIM（WeChat Insight Monitor）是一套用于采集与分析微信好友/群聊记录的前后端应用。
