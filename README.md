@@ -1,6 +1,11 @@
 
 # WIM（微信消息舆情分析）
-![产品截图](./public/1.png "wim截图")
+ 
+
+[![视频标题](./public/1.png)]([https://www.youtube.com/watch?v=VIDEO_ID](https://youtu.be/TFu56Qfr8HI))
+查看视频：https://youtu.be/TFu56Qfr8HI
+[查看视频](https://youtu.be/TFu56Qfr8HI "视频效果")
+
 **项目概述**
 - WIM（WeChat Insight Monitor）是一套用于采集与分析微信好友/群聊记录的前后端应用。
 - 微信消息的采集利用的是RPA，经过测试不会封号。
